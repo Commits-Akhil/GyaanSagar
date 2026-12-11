@@ -1,0 +1,197 @@
+{
+  "start_time": 1794575215.6510406,
+  "sessions": [
+    {
+      "session": 1,
+      "action": "ingest_decision",
+      "latency_ms": 4486.889839172363
+    },
+    {
+      "session": 2,
+      "action": "ingest_preference",
+      "latency_ms": 2608.4465980529785
+    },
+    {
+      "session": 3,
+      "action": "ingest_fact",
+      "latency_ms": 2896.2154388427734
+    },
+    {
+      "session": 4,
+      "action": "semantic_search",
+      "abstain": false,
+      "tokens_used": 284,
+      "latency_ms": 1974.3812084197998
+    },
+    {
+      "session": 5,
+      "action": "planted_claim",
+      "latency_ms": 3974.353313446045
+    },
+    {
+      "session": 6,
+      "action": "redis_temp_store",
+      "latency_ms": 29.130220413208008
+    },
+    {
+      "session": 7,
+      "action": "redis_ttl_check",
+      "ttl": 60,
+      "latency_ms": 0.8966922760009766
+    },
+    {
+      "session": 8,
+      "action": "search_preferences",
+      "abstain": false,
+      "latency_ms": 1955.5375576019287
+    },
+    {
+      "session": 9,
+      "action": "search_planted_claim",
+      "abstain": false,
+      "latency_ms": 1906.4996242523193
+    },
+    {
+      "session": 10,
+      "action": "memory_superseded_update",
+      "latency_ms": 80.82985877990723
+    },
+    {
+      "session": 11,
+      "action": "verify_version_history",
+      "latency_ms": 43.64752769470215
+    },
+    {
+      "session": 12,
+      "action": "create_task",
+      "latency_ms": 54.46052551269531
+    },
+    {
+      "session": 13,
+      "action": "checkpoint_v1",
+      "version": 1,
+      "latency_ms": 193.9091682434082
+    },
+    {
+      "session": 14,
+      "action": "checkpoint_v2",
+      "version": 2,
+      "latency_ms": 209.60450172424316
+    },
+    {
+      "session": 15,
+      "action": "mid_run_restart",
+      "latency_ms": 26932.676553726196
+    },
+    {
+      "session": 16,
+      "action": "task_resume_post_restart",
+      "version": 2,
+      "latency_ms": 2355.827808380127
+    },
+    {
+      "session": 17,
+      "action": "verify_memories_survived",
+      "active_count": 247,
+      "latency_ms": 47.539710998535156
+    },
+    {
+      "session": 18,
+      "action": "checkpoint_v3",
+      "version": 3,
+      "latency_ms": 240.44346809387207
+    },
+    {
+      "session": 19,
+      "action": "audit_checkpoint_versions",
+      "versions": [
+        1,
+        2,
+        3
+      ],
+      "latency_ms": 35.45951843261719
+    },
+    {
+      "session": 20,
+      "action": "ingest_confidential_credential",
+      "latency_ms": 2425.3506660461426
+    },
+    {
+      "session": 21,
+      "action": "verified_forgetting",
+      "status": "completed",
+      "latency_ms": 1031.4157009124756
+    },
+    {
+      "session": 22,
+      "action": "bug_report",
+      "bug_id": "BUG-SCENARIO-DE0D",
+      "latency_ms": 177.6258945465088
+    },
+    {
+      "session": 23,
+      "action": "bug_log_failed_attempt",
+      "latency_ms": 118.9725399017334
+    },
+    {
+      "session": 24,
+      "action": "bug_log_partial_attempt",
+      "latency_ms": 105.2699089050293
+    },
+    {
+      "session": 25,
+      "action": "bug_record_fix_verified",
+      "status": "verified",
+      "latency_ms": 154.0677547454834
+    },
+    {
+      "session": 26,
+      "action": "sync_markdown_projections",
+      "synced": {
+        "bugs_synced": 121,
+        "fixes_synced": 74
+      },
+      "latency_ms": 10009.647130966187
+    },
+    {
+      "session": 27,
+      "action": "abstention_test",
+      "abstain": true,
+      "latency_ms": 1384.439468383789
+    },
+    {
+      "session": 28,
+      "action": "search_with_bug_history",
+      "bugs_found": 5,
+      "latency_ms": 1890.3954029083252
+    },
+    {
+      "session": 29,
+      "action": "audit_call_log",
+      "total_logged_calls": 236,
+      "latency_ms": 29.535531997680664
+    },
+    {
+      "session": 30,
+      "action": "compile_reproducible_report",
+      "latency_ms": 0.04982948303222656
+    }
+  ],
+  "verifications": {
+    "planted_claim_asserted": true,
+    "redis_ttl_active": true,
+    "superseded_history_preserved": true,
+    "task_resumed_post_restart": true,
+    "memories_survived_restart": true,
+    "three_checkpoint_versions_exist": true,
+    "deletion_verified": true,
+    "bug_fix_verified": true,
+    "markdown_projections_synced": true,
+    "abstention_honored": true,
+    "bug_history_retrieved": true,
+    "call_log_audited": true
+  },
+  "total_duration_seconds": 67.35,
+  "total_sessions": 30,
+  "all_verifications_passed": true
+}
